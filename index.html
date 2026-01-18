@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hot Pizza King</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="header">
+      <nav id="nav_bar">
+        <a href="#" class="logo">
+          <img src="Images/logo.png" alt="Logo" />
+        </a>
+
+        <ul id="list">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#ingredients">Ingredients</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div id="side_nav">
+          <img src="Images/CartImage.png" alt="icon" />
+          <button id="loginBtn">Login</button>
+
+          
+          <div id="menu_btn">☰</div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="left_side">
+        <h1 id="heading">Hot Pizza King</h1>
+
+        <div id="title_line">
+          <p id="para_1">Delivery</p>
+          <span id="text">Service</span>
+        </div>
+
+        <p id="para_2">
+          Big flavor in every slice! 🍕 Explore our menu, find your nearest
+          spot, and taste the perfection. One bite is all it takes!
+        </p>
+
+        <div id="bar">
+          <img src="Images/location_icon.png" alt="location" />
+          <p>Okhla Phase 1, New Delhi</p>
+          <input type="text" placeholder="Search Food" />
+        </div>
+      </section>
+
+      <section id="right_side">
+        <img src="Images/MainImage.png" id="main-img" alt="Pizza Girl" />
+
+        <img src="Images/overlayImage.png" class="overlay o1" />
+        <img src="Images/overlayImage.png" class="overlay o2" />
+        <img src="Images/overlayImage.png" class="overlay o3" />
+      </section>
+    </main>
+
+    <section id="menu">
+      <h2 class="section-title">Popular Pizzas</h2>
+
+      <div class="slider">
+        <button class="slide-btn left">‹</button>
+
+        <div class="pizza-track">
+          <div class="pizza-card">
+            <img src="Images/pizzaImage.jpeg" />
+            <h3>Margherita</h3>
+          </div>
+
+          <div class="pizza-card">
+            <img src="Images/pizzaImage.jpeg" />
+            <h3>Pepperoni</h3>
+          </div>
+
+          <div class="pizza-card">
+            <img src="Images/pizzaImage.jpeg" />
+            <h3>Cheese Burst</h3>
+          </div>
+
+          
+          <div class="pizza-card">
+            <img src="Images/pizzaImage.jpeg" />
+            <h3>Veg Supreme</h3>
+          </div>
+
+          <div class="pizza-card">
+            <img src="Images/pizzaImage.jpeg" />
+            <h3>BBQ Paneer</h3>
+          </div>
+
+          <div class="pizza-card">
+            <img src="Images/pizzaImage.jpeg" />
+            <h3>Farm House</h3>
+          </div>
+        </div>
+
+        <button class="slide-btn right">›</button>
+      </div>
+    </section>
+
+    <section id="ingredients">
+      <h2 class="section-title">Fresh Ingredients</h2>
+      <p class="section-desc">
+        We use only hand-picked, farm-fresh ingredients to deliver the perfect
+        taste.
+      </p>
+
+      <div class="ingredients-grid">
+        <div class="ingredient-card">
+          <span>🧀</span>
+          <h3>Cheese</h3>
+          <p>Premium mozzarella for rich, creamy taste</p>
+        </div>
+
+        <div class="ingredient-card">
+          <span>🍅</span>
+          <h3>Tomatoes</h3>
+          <p>Freshly crushed Italian tomatoes</p>
+        </div>
+
+        <div class="ingredient-card">
+          <span>🌿</span>
+          <h3>Basil</h3>
+          <p>Organic basil leaves for aroma</p>
+        </div>
+
+        <div class="ingredient-card">
+          <span>🍄</span>
+          <h3>Mushrooms</h3>
+          <p>Hand-picked fresh mushrooms</p>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>Hot Pizza King</h3>
+          <p>Delivering happiness slice by slice 🍕</p>
+        </div>
+
+        <div class="footer-box">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#ingredients">Ingredients</a>
+        </div>
+
+        <div class="footer-box">
+          <h4>Contact</h4>
+          <p>📍 Ahmedabad</p>
+          <p>📞 +91 90160 74990</p>
+        </div>
+      </div>
+
+      <p class="copyright">© 2026 Hot Pizza King. All Rights Reserved.</p>
+    </footer>
+
+    <button id="loginBtn">Login</button>
+    
+
+    <section id="loginSection">
+      <div id="title">
+        <h1>Login Form</h1>
+        <span id="close">✖</span>
+      </div>
+
+      <form id="loginForm">
+        <label>Username</label>
+        <input
+          type="text"
+          id="username"
+          placeholder="Enter your name"
+          required
+        />
+
+        <label>Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          required
+        />
+
+        <button type="submit">Login</button>
+      </form>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
